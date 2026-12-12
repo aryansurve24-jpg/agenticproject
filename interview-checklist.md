@@ -36,7 +36,8 @@ Some answers come from what **you** built, and some from the full FinnacleDesk y
 For each question, write two or three sentences in your own words, with one real number or file name from your build.
 
 1.module 1: the basic architecture of the application is the user interface, the ai model, the api key etc.
-2.
+
+2.module 2: we know that these questions are right using the citations that are mentioned which mention the rules ued to build or give this answer.
 
 3.
 
@@ -44,8 +45,9 @@ For each question, write two or three sentences in your own words, with one real
 
 5.module 1:the data that goes to the model is the users question.
 
-6.
+6.module 2: the system uses dictionary and lists to store the vectors etc and also uses vector cosine similarity as an algorithm to find the closest vectors to the questions.
 
 7.module 1: the cost of the answer is based on the user question and hence the token count of the answer, and the cost of the answer is based on the number of tokens used, the output tokens are always costlier than the input tokens.
 
 8.module 1: we are trying to build finnacledesk a finance help desk module by module and in this module we built the calling functionality of the gemini api by establishing and using various functional requirements and generating the execution plan according to the requirements ans then executing the changes and finally achieved an answer for the question "what is finnacledesk" and recieved a feasible answer.
+module 2: we built a system to implement rag which used embedding models to convert chunks to embeddings or vectors and then used vector cosine similarity to find the relevant chunks and develop an answer, we did this using the 4 steps.
