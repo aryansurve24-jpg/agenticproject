@@ -49,4 +49,54 @@ def call_gemini(message_text: str, system_instruction: str) -> dict:
       usage_metadata (prompt_token_count, candidates_token_count, total_token_count);
     - duration: the seconds the call took, including any retries.
     """
-    raise NotImplementedError("Module 1: fill in call_gemini()")
+    # Step 2: Set up timing and client
+    start_time = time.time()
+    client = genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
+    
+    # Step 1: Create the retry wrapper function
+    @retry(stop=stop_after_attempt(3), wait=wait_exponential(multiplier=1, min=1, max=4))
+    def _call_with_retry():
+        """Inner function that handles the actual API call with retry logic."""
+        message_preview = message_text[:50] + "..." if len(message_text) > 50 else message_text
+        logger.info(f"Attempting Gemini call: {message_preview}")
+        
+        try:
+            # Step 3: Call Gemini with retry wrapper
+            response = client.models.generate_content(
+                model=MODEL_NAME,
+                contents=message_text,
+                config=types.GenerateContentConfig(system_instruction=system_instruction)
+            )
+            return response
+        except Exception as e:
+            logger.error(f"Gemini call failed: {e}")
+            raise
+    
+    # Execute the call with retry logic
+    try:
+        response = _call_with_retry()
+    except Exception as e:
+        # After all retries exhausted, raise GeminiAPIError
+        raise GeminiAPIError(f"Gemini API failed after 3 attempts: {str(e)}")
+    
+    # Step 4: Extract the response data
+    reply = getattr(response, "text", "") or ""
+    
+    usage = response.usage_metadata
+    usage_metadata = {
+        "input_tokens": usage.prompt_token_count,
+        "output_tokens": usage.candidates_token_count,
+        "total_tokens": usage.total_token_count
+    }
+    
+    # Step 5: Calculate duration and return
+    end_time = time.time()
+    duration = end_time - start_time
+    
+    logger.info(f"Gemini call succeeded: {usage_metadata['total_tokens']} tokens in {duration:.2f}s")
+    
+    return {
+        "reply": reply,
+        "usage_metadata": usage_metadata,
+        "duration": duration
+    }

@@ -1,0 +1,6 @@
+2026-12-12 13:15:33,694 - handler - INFO - Handling message from Rohan Gupta (E012)
+2026-12-12 13:15:35,339 - gemini_client - INFO - Attempting Gemini call: What is FinnacleDesk?
+2026-12-12 13:15:35,353 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-12-12 13:15:37,503 - httpx2 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-12 13:15:37,523 - gemini_client - INFO - Gemini call succeeded: 82 tokens in 3.12s
+2026-12-12 13:15:37,527 - handler - INFO - Successfully generated reply: 82 tokens
