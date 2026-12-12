@@ -35,11 +35,17 @@ Some answers come from what **you** built, and some from the full FinnacleDesk y
 
 For each question, write two or three sentences in your own words, with one real number or file name from your build.
 
-1.
+1.module 1: the basic architecture of the application is the user interface, the ai model, the api key etc.
 2.
+
 3.
-4.
-5.
+
+4.Module 1: the models api can fail due to various reasons such as server issues, in such cases we should implement exponential back off where in the request is sent 3 times and waiting after each request is sent and then exponenitally reducing the waiting time after each request is sent and still if the requewst fails then we give up.
+
+5.module 1:the data that goes to the model is the users question.
+
 6.
-7.
-8.
+
+7.module 1: the cost of the answer is based on the user question and hence the token count of the answer, and the cost of the answer is based on the number of tokens used, the output tokens are always costlier than the input tokens.
+
+8.module 1: we are trying to build finnacledesk a finance help desk module by module and in this module we built the calling functionality of the gemini api by establishing and using various functional requirements and generating the execution plan according to the requirements ans then executing the changes and finally achieved an answer for the question "what is finnacledesk" and recieved a feasible answer.
