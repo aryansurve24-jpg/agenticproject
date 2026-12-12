@@ -1,0 +1,26 @@
+2026-12-12 16:41:28,252 - httpx2 - INFO - HTTP Request: GET http://testserver/ "HTTP/1.1 200 OK"
+2026-12-12 16:41:28,294 - main - INFO - Loaded 10 employees from CSV
+2026-12-12 16:41:28,297 - httpx2 - INFO - HTTP Request: GET http://testserver/api/employees "HTTP/1.1 200 OK"
+2026-12-12 16:41:28,308 - handler - INFO - Handling message from Rohan Gupta (E012)
+2026-12-12 16:41:29,505 - httpx2 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-embedding-2:batchEmbedContents "HTTP/1.1 200 OK"
+2026-12-12 16:41:29,821 - handler - INFO - Handbook search completed in 1.51s
+2026-12-12 16:41:29,923 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-12-12 16:41:30,220 - httpx2 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-12-12 16:41:31,249 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-12-12 16:41:32,066 - httpx2 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-12 16:41:32,109 - gemini_client - INFO - Gemini call successful: 746 tokens in 2.20s
+2026-12-12 16:41:32,114 - handler - INFO - Successfully generated reply: 746 tokens
+2026-12-12 16:41:32,114 - main - INFO - Chat request processed for Rohan Gupta
+2026-12-12 16:41:32,120 - httpx2 - INFO - HTTP Request: POST http://testserver/api/chat "HTTP/1.1 200 OK"
+2026-12-12 16:41:32,159 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-12-12 16:41:32,999 - httpx2 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-12 16:41:33,027 - gemini_client - INFO - Gemini call successful: 19 tokens in 0.87s
+2026-12-12 16:41:33,035 - handler - INFO - Handling message from Test User (E012)
+2026-12-12 16:41:33,610 - httpx2 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-embedding-2:batchEmbedContents "HTTP/1.1 200 OK"
+2026-12-12 16:41:33,657 - handler - INFO - Handbook search completed in 0.62s
+2026-12-12 16:41:33,688 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-12-12 16:41:33,908 - httpx2 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-12-12 16:41:34,937 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-12-12 16:41:36,170 - httpx2 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-12 16:41:36,200 - gemini_client - INFO - Gemini call successful: 683 tokens in 2.51s
+2026-12-12 16:41:36,202 - handler - INFO - Successfully generated reply: 683 tokens

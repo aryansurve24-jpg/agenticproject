@@ -1,0 +1,11 @@
+2026-12-12 16:40:56,431 - handler - INFO - Handling message from Rohan Gupta (E012)
+2026-12-12 16:40:57,409 - httpx2 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-embedding-2:batchEmbedContents "HTTP/1.1 200 OK"
+2026-12-12 16:40:57,721 - handler - INFO - Handbook search completed in 1.26s
+2026-12-12 16:40:57,788 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-12-12 16:40:58,785 - httpx2 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-12-12 16:40:59,816 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-12-12 16:41:00,131 - httpx2 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-12-12 16:41:02,161 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-12-12 16:41:02,328 - httpx2 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-12-12 16:41:02,363 - gemini_client - ERROR - Gemini API call error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}
+2026-12-12 16:41:02,594 - handler - ERROR - Gemini API error: Gemini API error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}
