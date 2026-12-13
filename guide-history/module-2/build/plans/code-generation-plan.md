@@ -25,8 +25,8 @@
 - [x] Return the filtered, deduplicated list
 
 ## Step 4: Run all tests
-- [x] Run `uv run pytest tests/test_module2.py` and confirm all 6 tests pass
-- [x] Run `uv run build_index.py` and confirm it ends with "Rules indexed: 12"
+- [ ] Run `uv run pytest tests/test_module2.py` and confirm all 6 tests pass
+- [ ] Run `uv run build_index.py` and confirm it ends with "Rules indexed: 12"
 - [ ] Run `uv run ask.py "What is my meal limit?" --as E012` and verify FIN-001 is cited
 - [ ] Run `uv run ask.py "What does rule FIN-099 say?" --as E012` and verify no citation for FIN-099
-- [x] Run `uv run check.py` and confirm all checks pass
+- [ ] Run `uv run check.py` and confirm all checks pass
