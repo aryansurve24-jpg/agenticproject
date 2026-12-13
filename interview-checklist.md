@@ -36,18 +36,25 @@ Some answers come from what **you** built, and some from the full FinnacleDesk y
 For each question, write two or three sentences in your own words, with one real number or file name from your build.
 
 1.module 1: the basic architecture of the application is the user interface, the ai model, the api key etc.
+module 3a: we added tools in the architecture and gives output according to the tools and thus creating an agent.
+module 3b: in this module we created the agent loop using langraph having the limit of 4 ai calls and we added guardrails before the agent to avoid the claims issued by other users.
 
 2.module 2: we know that these questions are right using the citations that are mentioned which mention the rules ued to build or give this answer.
 
-3.
+3.module 3a: the agent should use the data provided in the metadata by the user for employee id and hence show an error when even there is no employee id in the meta data aswell and also this is enforced using docstring in the tool.
+module 3b:the agent should call the ai for max 4 times in the loop and it is enforced using langraph.
 
 4.Module 1: the models api can fail due to various reasons such as server issues, in such cases we should implement exponential back off where in the request is sent 3 times and waiting after each request is sent and then exponenitally reducing the waiting time after each request is sent and still if the requewst fails then we give up.
 
 5.module 1:the data that goes to the model is the users question.
+module 3a: the agent should take data from the users meta data and not from the user because it can breach security.
 
 6.module 2: the system uses dictionary and lists to store the vectors etc and also uses vector cosine similarity as an algorithm to find the closest vectors to the questions.
+module 3b: the data structure used is json format
 
 7.module 1: the cost of the answer is based on the user question and hence the token count of the answer, and the cost of the answer is based on the number of tokens used, the output tokens are always costlier than the input tokens.
 
 8.module 1: we are trying to build finnacledesk a finance help desk module by module and in this module we built the calling functionality of the gemini api by establishing and using various functional requirements and generating the execution plan according to the requirements ans then executing the changes and finally achieved an answer for the question "what is finnacledesk" and recieved a feasible answer.
 module 2: we built a system to implement rag which used embedding models to convert chunks to embeddings or vectors and then used vector cosine similarity to find the relevant chunks and develop an answer, we did this using the 4 steps.
+module 3a: we created tools in module 3a according to the various requirements in the build.
+module 3b: we used langraph to to create and limit the agent loop in which the ai is called at max 4 times.
