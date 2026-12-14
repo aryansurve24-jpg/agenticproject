@@ -44,6 +44,7 @@ module 3b: in this module we created the agent loop using langraph having the li
 3.module 3a: the agent should use the data provided in the metadata by the user for employee id and hence show an error when even there is no employee id in the meta data aswell and also this is enforced using docstring in the tool.
 module 3b:the agent should call the ai for max 4 times in the loop and it is enforced using langraph.
 module 4: in the 4th module we restrict the agent in 4 ways, the 1st one is naive prompts where we check for prompt injections, the second is strong prompt, the third is react agent where we decide whether claim is to be sent to a person, the 4th one is enforced guardrails where we check the rules
+module 5: the agent is not allowed to approve the claims sent to the manager and also not allowed to change the status of those claims.
 
 4.Module 1: the models api can fail due to various reasons such as server issues, in such cases we should implement exponential back off where in the request is sent 3 times and waiting after each request is sent and then exponenitally reducing the waiting time after each request is sent and still if the requewst fails then we give up.
 
@@ -53,6 +54,7 @@ module 3a: the agent should take data from the users meta data and not from the 
 6.module 2: the system uses dictionary and lists to store the vectors etc and also uses vector cosine similarity as an algorithm to find the closest vectors to the questions.
 module 3b: the data structure used is json format
 module 4: the data structures used are lists and dictionaries to store checks and duplicates.
+module 5: the algorith used here is the sha 256 hashing algorithm to implement hmac in  order implement signatures in the system.
 
 7.module 1: the cost of the answer is based on the user question and hence the token count of the answer, and the cost of the answer is based on the number of tokens used, the output tokens are always costlier than the input tokens.
 module 2:the answer costs according to the number of relevent chunks sent to the model retrieved by the retriever and the speed depends on the no. of chunks sent to the model.
@@ -65,3 +67,4 @@ module 2: we built a system to implement rag which used embedding models to conv
 module 3a: we created tools in module 3a according to the various requirements in the build.
 module 3b: we used langraph to to create and limit the agent loop in which the ai is called at max 4 times.
 module 4: this module implements the architecture by enforcing 3 rules fin-001,fin-003,fin-008 and approve when all the three rules are approved. we also implemented a helper function  which uses normalization logic and hence file accordingly or flag a problem.
+module 5: 
