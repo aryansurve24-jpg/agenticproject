@@ -38,8 +38,10 @@ For each question, write two or three sentences in your own words, with one real
 1.module 1: the basic architecture of the application is the user interface, the ai model, the api key etc.
 module 3a: we added tools in the architecture and gives output according to the tools and thus creating an agent.
 module 3b: in this module we created the agent loop using langraph having the limit of 4 ai calls and we added guardrails before the agent to avoid the claims issued by other users.
+module 6: we create an architecture to complete ci part of the system in this module. we created the required eval and scenario files, these two files are used to establish the rules for ci and hence the evaluation happens.
 
 2.module 2: we know that these questions are right using the citations that are mentioned which mention the rules ued to build or give this answer.
+module 6: in this module we have establised evals and scenarios to check whether the ai is right so we implement ci where in we check using the semantics.
 
 3.module 3a: the agent should use the data provided in the metadata by the user for employee id and hence show an error when even there is no employee id in the meta data aswell and also this is enforced using docstring in the tool.
 module 3b:the agent should call the ai for max 4 times in the loop and it is enforced using langraph.
@@ -61,10 +63,12 @@ module 2:the answer costs according to the number of relevent chunks sent to the
 module 3a: in this module ai is called to choose the relevant answer once and then when the tool gives the relevant answer and then ai is called for the second time when constructing a natural language answer, thus costing for the two calls.
 module 3b: in this module as well the costing depends on the no. of times the ai is called however in this module ai is called 4 timed at max.
 module 4: the only costing over here is dependant on when ai is called to process the image and depends on the image clarity.
+module 6: the cost is to run the eval files on ci on github side. other processes like installing dependencies and creating a vm takes very less time.
 
 8.module 1: we are trying to build finnacledesk a finance help desk module by module and in this module we built the calling functionality of the gemini api by establishing and using various functional requirements and generating the execution plan according to the requirements ans then executing the changes and finally achieved an answer for the question "what is finnacledesk" and recieved a feasible answer.
 module 2: we built a system to implement rag which used embedding models to convert chunks to embeddings or vectors and then used vector cosine similarity to find the relevant chunks and develop an answer, we did this using the 4 steps.
 module 3a: we created tools in module 3a according to the various requirements in the build.
 module 3b: we used langraph to to create and limit the agent loop in which the ai is called at max 4 times.
 module 4: this module implements the architecture by enforcing 3 rules fin-001,fin-003,fin-008 and approve when all the three rules are approved. we also implemented a helper function  which uses normalization logic and hence file accordingly or flag a problem.
-module 5: 
+module 5: based on the module i built links.py where in we built 4 functions which are sign(), make_token(), check_token() and record_decision. we then ran the code and the test and then added a tag and pushed it.
+module 6: in this module in order to do ci in github we built evals.yml and scenarios.yml and also added 2 scenarios to fit the eval better then we added a tag and pushed it.
